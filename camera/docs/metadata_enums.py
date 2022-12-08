@@ -24,6 +24,8 @@ from metadata_parser_xml import *
 from os.path import relpath
 from os import getcwd
 
+import utils.transport
+import utils.session
 if __name__ == "__main__":
   if len(sys.argv) <= 4:
     print("Usage: %s <filename.xml> <template_name> <output_directory> [<copyright_year>]"
